@@ -1,4 +1,4 @@
-function is(r){return r&&r.__esModule&&Object.prototype.hasOwnProperty.call(r,"default")?r.default:r}/*! *****************************************************************************
+import{g as is}from"./index-CUXblqNs.js";/*! *****************************************************************************
 Copyright (c) Microsoft Corporation.
 
 Permission to use, copy, modify, and/or distribute this software for any
