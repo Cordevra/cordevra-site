@@ -54,6 +54,16 @@
       "dest": "https://api.cordevra.com/sanctum/$1"
     },
     {
+      "src": "/([a-z0-9-]+)/(sms-terms|privacy|sms-opt-in)/?",
+      "has": [
+        {
+          "type": "host",
+          "value": "app.cordevra.com"
+        }
+      ],
+      "dest": "https://api.cordevra.com/legal/$1/$2"
+    },
+    {
       "src": "/assets/(.*)",
       "has": [
         {
