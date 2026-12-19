@@ -316,16 +316,20 @@ details p{color:var(--muted);margin-top:10px;font-size:16px}
 .final .wl-extra select{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:#E6ECF3}
 .final .wl-extra option{color:var(--ink)}
 
-footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
-.foot a:hover{color:var(--ink)}
-.foot-links{display:flex;gap:18px}
-.foot-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;font-size:14px;color:var(--muted);margin-bottom:32px}
+/* footer: dark, like the hero (Nat, Dec 19: "more tech, modern") */
+footer{padding:64px 0 40px;margin-top:96px;background:#0B1624;color:#9FB0C3;border-top:1px solid rgba(94,234,212,.12);position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;inset:-40% -10% auto auto;width:520px;height:520px;background:radial-gradient(closest-side,rgba(14,147,132,.22),transparent);pointer-events:none}
+footer .wrap{position:relative}
+footer .logo{color:#fff!important}
+.foot-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;font-size:14px;color:#9FB0C3;margin-bottom:32px}
 .foot-cols p{max-width:260px;margin-top:10px}
 .foot-col{display:grid;gap:8px;align-content:start}
-.foot-col .foot-h{font-weight:800;color:var(--ink);font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 4px}
-.foot-cols a:hover{color:var(--ink)}
-.foot-cols+.foot{border-top:1px solid var(--line);padding-top:24px}
+.foot-h{font-weight:800;color:#fff;font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 4px!important}
+.foot-cols a{color:#9FB0C3}
+.foot-cols a:hover,.foot a:hover{color:#5EEAD4}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:#7E90A6;border-top:1px solid rgba(255,255,255,.08);padding-top:24px}
+.foot a{color:#5EEAD4!important}
+
 @media (max-width:860px){.foot-cols{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.foot-cols{grid-template-columns:1fr}}
 
@@ -689,7 +693,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
   <div class="wrap">
     <div class="foot-cols">
       <div class="foot-col">
-        <a href="#" class="logo" style="font-size:18px;color:var(--ink)"><svg style="width:24px;height:24px"><use href="#mark"/></svg>cordevra</a>
+        <a href="#" class="logo" style="font-size:18px"><svg style="width:24px;height:24px"><use href="#mark"/></svg>cordevra</a>
         <p>One system for your entire bookkeeping firm.</p>
       </div>
       <div class="foot-col"><p class="foot-h">Features</p><a href="/client-portal-for-bookkeepers">Client portal</a><a href="/quickbooks-review">QuickBooks review</a><a href="/e-signatures-for-bookkeeping-firms">E-signatures</a><a href="/recurring-workflows">Recurring workflows</a><a href="#features">All features</a></div>
@@ -697,7 +701,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
       <div class="foot-col"><p class="foot-h">Company</p><a href="mailto:support@cordevra.com">support@cordevra.com</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div>
     </div>
     <div class="foot">
-      <span>Questions? <a href="mailto:support@cordevra.com" style="color:var(--accent-d);font-weight:700">support@cordevra.com</a></span>
+      <span>Questions? <a href="mailto:support@cordevra.com" style="font-weight:700">support@cordevra.com</a></span>
       <span>© 2026 Cordevra LLC. All rights reserved.</span>
     </div>
   </div>
