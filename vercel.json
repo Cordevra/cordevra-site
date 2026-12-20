@@ -95,6 +95,10 @@
       "dest": "/$1/index.html"
     },
     {
+      "src": "/help/([a-z0-9-]+)/?",
+      "dest": "/help/$1/index.html"
+    },
+    {
       "src": "/blog/([a-z0-9-]+)/?",
       "dest": "/blog/$1/index.html"
     }

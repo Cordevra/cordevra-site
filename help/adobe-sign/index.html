@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adobe Acrobat Sign integration: setup and use | Cordevra Help</title>
+<meta name="description" content="How a bookkeeping firm connects its own Adobe Acrobat Sign account to Cordevra, sends documents for signature, and where signed copies and audit reports are saved.">
+<link rel="canonical" href="https://www.cordevra.com/help/adobe-sign">
+<meta property="og:title" content="Adobe Acrobat Sign integration: setup and use | Cordevra Help">
+<meta property="og:description" content="How a bookkeeping firm connects its own Adobe Acrobat Sign account to Cordevra, sends documents for signature, and where signed copies and audit reports are saved.">
+<meta property="og:url" content="https://www.cordevra.com/help/adobe-sign">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cordevra">
+<meta property="og:image" content="https://www.cordevra.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E1A2B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1A2B'/%3E%3Cpath d='M44 18.5A19 19 0 1 0 44 45.5' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='49' cy='32' r='5' fill='%2314B8A6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 64 64">
+    <path d="M44 18.5A19 19 0 1 0 44 45.5" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="49" cy="32" r="5" fill="#14B8A6"/>
+  </symbol>
+</svg>
+<nav id="nav" aria-label="Main">
+  <div class="nav-in">
+    <a href="/" class="logo" aria-label="Cordevra home"><svg><use href="#mark"/></svg>cordevra</a>
+    <div class="nav-links">
+      <div class="drop"><a href="/#features" class="drop-t" aria-haspopup="true">Features</a><div class="drop-m"><div><a href="/client-portal-for-bookkeepers">Client portal</a><a href="/quickbooks-review">QuickBooks review</a><a href="/e-signatures-for-bookkeeping-firms">E-signatures</a><a href="/recurring-workflows">Recurring workflows</a><a href="/#features" class="all">All features</a></div></div></div>
+      <a href="/#how" class="opt">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#roadmap" class="opt">Roadmap</a>
+      <a href="/blog">Blog</a>
+      <a href="/#faq">FAQ</a>
+    </div>
+    <a href="https://app.cordevra.com/register" class="btn btn-primary">Start free trial</a>
+  </div>
+</nav>
+<header class="phero">
+  <div class="wrap phero-in">
+    <div class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>Help</span> <span aria-hidden="true">/</span> <span aria-current="page">Adobe Acrobat Sign</span></div>
+    <span class="eyebrow dark">Help &middot; Integrations</span>
+    <h1>Adobe Acrobat Sign <span class="serif">in Cordevra</span></h1>
+    <p class="lead">Send documents for signature through your firm's own Adobe Acrobat Sign account, without leaving Cordevra. Signed copies and Adobe's audit report are saved on the client's record automatically.</p>
+  </div>
+</header>
+<main class="content">
+  <div class="wrap">
+    <article class="prose">
+
+<h2>What you need</h2>
+<ul>
+<li>A Cordevra account, signed in as the firm Owner or an Admin (or a role with access to <strong>Settings &gt; Integrations</strong>).</li>
+<li>An Adobe Acrobat Sign account for your firm, with a user who can send agreements.</li>
+</ul>
+
+<h2>1. Connect your firm's Adobe Sign account</h2>
+<ol>
+<li>In Cordevra, open <strong>Settings &gt; Integrations</strong> and find <strong>Adobe Acrobat Sign</strong>.</li>
+<li>Click <strong>Connect Adobe Sign</strong>. Adobe's sign-in page opens.</li>
+<li>Sign in with your firm's Adobe Acrobat Sign login and click <strong>Allow</strong> to give Cordevra access.</li>
+<li>You return to Cordevra, and the card shows <strong>Connected</strong>, the Adobe account it is connected as, who connected it and when.</li>
+</ol>
+<p>Cordevra asks Adobe only for what it needs to send and follow your agreements: reading your Adobe user, and reading, creating and sending agreements for that user. When instant status updates are on, it also registers status notifications (webhooks) for the agreements it sends. Adobe's access keys are stored encrypted on Cordevra's servers and are never shown in the app.</p>
+<p>One Adobe Sign account is connected per firm. Everyone on the team who may send signatures sends through it.</p>
+
+<h2>2. Choose who emails your signers</h2>
+<p>On the same card, under <strong>Who emails the signers</strong>:</p>
+<ul>
+<li><strong>Emails from your firm (recommended):</strong> Cordevra emails each signer their Adobe signing link with your firm's logo and colours, with a line saying the e-signature is by Adobe Acrobat Sign. Each signer receives the signed PDF when everyone has signed.</li>
+<li><strong>Emails from Adobe:</strong> Adobe sends its own emails from your connected Adobe account.</li>
+</ul>
+<p>Either way, signers sign on Adobe's secure signing page.</p>
+
+<h2>3. Send a document for signature</h2>
+<ol>
+<li>Open <strong>E-signatures</strong> and the <strong>Adobe Sign</strong> tab, then click <strong>Send with Adobe Sign</strong>.</li>
+<li>Choose the client (optional), then the document: a PDF <strong>from your computer</strong> or a PDF already in <strong>the client's Files</strong>.</li>
+<li>Give it a name, add the signers (name and email) <strong>in signing order</strong>, and add an optional message.</li>
+<li>Choose how to send:
+  <ul>
+  <li><strong>Continue to place fields</strong> (recommended): Adobe's editor opens in a new tab so you can preview the document and drag signature, initials, date and text fields onto the pages for each signer. Click <strong>Send</strong> in Adobe's editor when you are done.</li>
+  <li><strong>Send now</strong>: Adobe adds a signature block at the end of the document and the first signer is emailed right away.</li>
+  </ul>
+</li>
+</ol>
+<p>Signers sign one after another: each signer gets their link when the signer before them has signed.</p>
+
+<h2>4. Follow the status</h2>
+<p>The Adobe Sign tab lists every agreement sent from Cordevra with its status: <em>Fields to place</em>, <em>Out for signature</em>, <em>Signed</em>, <em>Declined</em>, <em>Cancelled</em> or <em>Expired</em>.</p>
+<ul>
+<li>Statuses update automatically: as soon as Adobe reports a change when instant updates are on, and otherwise every 15 minutes. <strong>Refresh</strong> updates one agreement right away.</li>
+<li><strong>Remind</strong> sends a new email to whoever's turn it is to sign.</li>
+<li><strong>Cancel</strong> cancels the agreement in Adobe Sign; the signers are told it was cancelled.</li>
+<li>The team is notified in Cordevra when an agreement is signed or declined.</li>
+</ul>
+
+<h2>5. Where signed documents are saved</h2>
+<p>When everyone has signed, Cordevra downloads the signed PDF from Adobe with <strong>Adobe's audit report attached</strong> and saves it in the client's <strong>Files &gt; Contracts</strong> folder, where the team can open it and share it with the client through the client portal. The original agreement also stays in your Adobe Sign account.</p>
+
+<h2>6. Disconnect</h2>
+<p>In <strong>Settings &gt; Integrations &gt; Adobe Acrobat Sign</strong>, click <strong>Disconnect</strong>. Cordevra deletes its access keys for your Adobe account and stops sending through it. Documents already sent stay in your Adobe account, and signed copies already saved stay in the client's Files. You can also remove Cordevra's access from your Adobe account settings at any time. To use a different Adobe account, disconnect and connect again with that login.</p>
+
+<h2>Troubleshooting</h2>
+<ul>
+<li><strong>"Adobe didn't allow access"</strong>: sign in at Adobe with the Adobe Sign account your firm uses. If it still fails, your Adobe account administrator may need to allow Cordevra in Acrobat Sign's account settings.</li>
+<li><strong>"Needs reconnect"</strong>: Adobe ended Cordevra's access (for example after a password change or when access was removed). Click <strong>Connect again</strong>.</li>
+</ul>
+
+<div class="note"><p>Rules for electronic signatures vary by country, state and document type. Check what applies to your documents. Questions about this integration: <a href="mailto:support@cordevra.com">support@cordevra.com</a>.</p></div>
+
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-cols">
+      <div class="foot-col">
+        <a href="/" class="logo" style="font-size:18px"><svg style="width:24px;height:24px"><use href="#mark"/></svg>cordevra</a>
+        <p>One system for your entire bookkeeping firm.</p>
+      </div>
+      <div class="foot-col"><p class="foot-h">Features</p><a href="/client-portal-for-bookkeepers">Client portal</a><a href="/quickbooks-review">QuickBooks review</a><a href="/e-signatures-for-bookkeeping-firms">E-signatures</a><a href="/recurring-workflows">Recurring workflows</a><a href="/#features">All features</a></div>
+      <div class="foot-col"><p class="foot-h">Resources</p><a href="/blog">Blog</a><a href="/#pricing">Pricing</a><a href="https://demo.cordevra.com" target="_blank" rel="noopener">Live demo</a><a href="/#faq">FAQ</a></div>
+      <div class="foot-col"><p class="foot-h">Company</p><a href="mailto:support@cordevra.com">support@cordevra.com</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div>
+    </div>
+    <div class="foot">
+      <span>Questions? <a href="mailto:support@cordevra.com" style="font-weight:700">support@cordevra.com</a></span>
+      <span>© 2026 Cordevra LLC. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>
