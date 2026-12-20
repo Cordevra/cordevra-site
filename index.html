@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cordevra — One system. Your entire firm.</title>
+<title>Cordevra — Stop chasing clients for answers</title>
 <meta name="description" content="One system for your entire bookkeeping firm: practice management, client portal, forms, e-signatures, documents, payments, scheduling, payables and receivables, and QuickBooks review. Plans from $29/month. Start your 15-day free trial.">
-<meta property="og:title" content="Cordevra — One system. Your entire firm.">
+<meta property="og:title" content="Cordevra — Stop chasing clients for answers">
 <meta property="og:description" content="Practice management, client portal, forms, e-signatures, payments, scheduling and QuickBooks review in one platform for bookkeeping firms. Plans from $29/month.">
 <link rel="canonical" href="https://www.cordevra.com/">
 <meta property="og:url" content="https://www.cordevra.com/">
@@ -46,7 +46,7 @@ a{color:inherit;text-decoration:none}
 h1,h2,h3{line-height:1.08;letter-spacing:-.03em}
 h2{font-size:clamp(32px,4.6vw,56px);font-weight:800}
 h2 .serif{font-size:1.08em}
-.section{padding:110px 0}
+.section{padding:80px 0}
 .section-head{max-width:760px;margin-bottom:56px}
 .section-head p{color:var(--muted);font-size:18px;margin-top:16px}
 .center{text-align:center;margin-left:auto;margin-right:auto}
@@ -85,10 +85,10 @@ nav.light .nav-in{background:rgba(255,255,255,.85);color:var(--ink);border-color
 .hero-in{text-align:center;position:relative}
 .hero h1{font-size:clamp(46px,8.4vw,108px);font-weight:800;margin:22px auto 22px;max-width:1000px}
 .hero h1 .serif{color:var(--mint);font-size:1.06em}
-.rotator{display:inline-grid;color:var(--mint);min-width:8.5em;text-align:left;vertical-align:bottom;overflow:hidden}
-.rotator span{grid-area:1/1;opacity:0;transform:translateY(60%);transition:opacity .45s,transform .45s;white-space:nowrap}
-.rotator span.on{opacity:1;transform:none}
-.rotator span.out{opacity:0;transform:translateY(-60%)}
+.rotator{display:inline-grid;color:var(--mint);min-width:8.5em;text-align:left;vertical-align:bottom;overflow:hidden;position:relative}
+.rotator span{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(60%);transition:opacity .35s,transform .35s,visibility 0s .35s;white-space:nowrap}
+.rotator span.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .35s,visibility 0s}
+.rotator span.out{opacity:0;visibility:hidden;transform:translateY(-60%)}
 .for-line{font-size:clamp(20px,2.6vw,28px);font-weight:700;color:#fff;margin:-6px 0 18px}
 .hero .lead{font-size:clamp(18px,2.1vw,21px);color:#C9D3E0;max-width:740px;margin:0 auto 34px}
 .hero .lead b{color:#fff}
@@ -232,7 +232,7 @@ nav.light .nav-in{background:rgba(255,255,255,.85);color:var(--ink);border-color
 .founding .left{display:flex;align-items:center;gap:20px}
 
 /* calculator */
-.calc{margin-top:28px;display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
+.calc{margin:28px auto 0;display:grid;grid-template-columns:1fr;gap:12px;max-width:640px;text-align:center}.calc .calc-box{text-align:left}
 .calc-box{border:1px solid var(--line);border-radius:24px;padding:28px;background:#fff}
 .calc-box h3{font-size:20px}
 .calc-box p.small{color:var(--muted);font-size:14.5px;margin-top:4px}
@@ -316,21 +316,25 @@ details p{color:var(--muted);margin-top:10px;font-size:16px}
 .final .wl-extra select{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:#E6ECF3}
 .final .wl-extra option{color:var(--ink)}
 
-footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
-.foot a:hover{color:var(--ink)}
-.foot-links{display:flex;gap:18px}
-.foot-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;font-size:14px;color:var(--muted);margin-bottom:32px}
+/* footer: dark, like the hero (Nat, Dec 19: "more tech, modern") */
+footer{padding:64px 0 40px;margin-top:96px;background:#0B1624;color:#9FB0C3;border-top:1px solid rgba(94,234,212,.12);position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;inset:-40% -10% auto auto;width:520px;height:520px;background:radial-gradient(closest-side,rgba(14,147,132,.22),transparent);pointer-events:none}
+footer .wrap{position:relative}
+footer .logo{color:#fff!important}
+.foot-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;font-size:14px;color:#9FB0C3;margin-bottom:32px}
 .foot-cols p{max-width:260px;margin-top:10px}
 .foot-col{display:grid;gap:8px;align-content:start}
-.foot-col .foot-h{font-weight:800;color:var(--ink);font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 4px}
-.foot-cols a:hover{color:var(--ink)}
-.foot-cols+.foot{border-top:1px solid var(--line);padding-top:24px}
+.foot-h{font-weight:800;color:#fff;font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 4px!important}
+.foot-cols a{color:#9FB0C3}
+.foot-cols a:hover,.foot a:hover{color:#5EEAD4}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:#7E90A6;border-top:1px solid rgba(255,255,255,.08);padding-top:24px}
+.foot a{color:#5EEAD4!important}
+
 @media (max-width:860px){.foot-cols{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.foot-cols{grid-template-columns:1fr}}
 
 /* reveal */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal{opacity:.001;transform:translateY(10px);transition:opacity .25s ease,transform .25s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
@@ -352,7 +356,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
   .ask-head{flex-wrap:wrap}.ask-head span{margin-left:0;width:100%}
   .shot-wrap{padding-bottom:60px}
   .nav-links{display:none}
-  .section{padding:80px 0}
+  .section{padding:56px 0}
   .bento,.road,.addons{grid-template-columns:1fr}
   .t-wide{grid-column:span 1}
   .waitlist{flex-direction:column;border-radius:20px;padding:10px}
@@ -365,6 +369,47 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
   .founding{padding:22px}
   .founding .left{flex-direction:column;align-items:flex-start}
 }
+
+/* Dec 19 site review */
+.cost{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;max-width:980px;margin:32px auto 0;align-items:center}
+.cost-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cost-list label{display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;font-weight:600;font-size:14.5px;cursor:pointer}
+.cost-list label span{margin-left:auto;color:var(--muted);font-weight:600}
+.cost-list input{accent-color:#0E9384;width:16px;height:16px}
+.cost-out{display:grid;gap:12px}
+.cost-out>div{border-radius:18px;padding:18px 22px;background:#F6F8FB;border:1px solid var(--line)}
+.cost-out small{display:block;color:var(--muted);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.cost-out b{font-size:34px;color:var(--ink)}
+.cost-out .was{text-decoration:line-through;text-decoration-color:#E11D48;text-decoration-thickness:3px;color:#5B6B80}
+.cost-out .one{background:var(--ink);border-color:var(--ink)}
+.cost-out .one small,.cost-out .one em{color:#9FB0C3}.cost-out .one b{color:#fff}.cost-out .one b span{font-size:15px;color:#9FB0C3}
+.cost-out em{display:block;font-style:normal;font-size:14px}
+.migrate{display:flex;flex-wrap:wrap;text-align:center;align-items:center;justify-content:center;gap:4px 8px;color:#C9D3E0;font-size:15px;margin-top:10px}.migrate svg{width:18px;height:18px;color:var(--mint)}.migrate b{color:#fff}
+.trust{background:#0B1524;border-top:1px solid rgba(255,255,255,.06)}
+.trust-in{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;padding:18px 0;color:#C9D3E0;font-size:14px;font-weight:600}
+.trust-in span{display:flex;align-items:center;gap:8px}.trust-in svg{width:16px;height:16px;color:var(--mint)}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.diff .tile{min-height:0}
+.diff .money{grid-column:1/-1;background:linear-gradient(110deg,#0E1A2B,#16343F 60%,#0E9384);color:#fff;border:0}
+.diff .money p{color:#C9D3E0}.diff .money h3{color:#fff}.diff .money .mini div{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:#fff}
+.diff .money .mini .ok{color:#5EEAD4}.diff .money .mini .wait{color:#FCD34D}
+@media (max-width:860px){.cost{grid-template-columns:1fr}.cost-list{grid-template-columns:1fr}.diff{grid-template-columns:1fr}}
+.problem .pain{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:28px;max-width:980px;margin:36px auto 0}
+.pain-tools{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pain-tools s{padding:8px 14px;border-radius:999px;background:#F1F4F8;color:#5B6B80;font-size:14px;font-weight:600;text-decoration-color:#E11D48;text-decoration-thickness:2px}
+.pain-arrow{font-size:40px;color:var(--accent-d,#0E9384);font-weight:800}
+.pain-one{display:flex;align-items:center;gap:14px;background:var(--ink);color:#fff;border-radius:20px;padding:20px 24px;box-shadow:0 20px 50px -24px rgba(14,26,43,.6)}
+.pain-one svg{width:40px;height:40px;color:var(--mint)}
+.pain-one b{display:block;font-size:20px}.pain-one span{color:#9FB0C3;font-size:14px}
+.guide-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.guide-cards a{display:grid;gap:6px;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fff;transition:transform .2s,box-shadow .2s}
+.guide-cards a:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(14,26,43,.35)}
+.guide-cards b{font-size:17px;color:var(--ink)}.guide-cards span:not(.tag){color:var(--muted);font-size:14px}
+.more-link{font-weight:700;color:var(--accent-d,#0E9384)}
+.mini{margin-top:14px;display:grid;gap:8px;font-size:13px}
+.mini div{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#F6F8FB;border:1px solid var(--line);border-radius:12px;padding:9px 12px;color:#22324A}
+.mini .ok{color:#047857;font-weight:700;white-space:nowrap}.mini .wait{color:#B45309;font-weight:700;white-space:nowrap}.mini .q{color:#5B6B80}
+@media (max-width:860px){.problem .pain{grid-template-columns:1fr}.pain-arrow{transform:rotate(90deg);justify-self:center}.guide-cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -396,34 +441,20 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
   <div class="grid" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <span class="eyebrow dark"><span class="pulse"></span>Now open · 15-day free trial</span>
-    <h1>One system.<br><span class="serif">Your entire firm.</span></h1>
-    <p class="for-line">Built for <span class="rotator" aria-live="polite"><span class="on">your clients.</span><span>your deadlines.</span><span>your portal.</span><span>your billing.</span><span>your team.</span></span></p>
-    <p class="lead">Practice management, client portal, forms, e-signatures, documents, payments, scheduling, payables, receivables, QuickBooks review and financial statements for your clients: <b>the tools bookkeeping firms pay for separately, built as one platform.</b> Plans from <b>$29/month</b>, billed yearly.</p>
+    <h1>Stop chasing clients<br><span class="serif">for answers.</span></h1>
+    <p class="for-line">They reply in the portal, and it lands in QuickBooks. <b>One system for your entire firm.</b></p>
+    <p class="lead">Workflows, client portal and QuickBooks review in one place. From <b>$29/month</b>.</p>
 
     <form class="waitlist js-waitlist" novalidate>
       <input type="email" name="email" placeholder="you@yourfirm.com" aria-label="Work email">
       <button class="btn btn-primary" type="submit">Start free trial →</button>
     </form>
     <p class="form-note">15-day free trial, no card needed.</p>
-    <div class="hero-links"><a href="https://demo.cordevra.com" target="_blank" rel="noopener">Explore the live demo →</a><a href="#pricing">See pricing →</a></div>
-
-    <div class="stack" id="stack" tabindex="0" role="button" aria-label="Cordevra: hover, tap or press Enter to see the ten tools it includes.">
-      <span class="tool" style="--x:-360px;--y:-90px;--r:-6deg;--d:0s">Practice management app</span>
-      <span class="tool" style="--x:-120px;--y:-120px;--r:4deg;--d:.05s">Client portal</span>
-      <span class="tool" style="--x:150px;--y:-110px;--r:-3deg;--d:.1s">Form builder</span>
-      <span class="tool" style="--x:370px;--y:-70px;--r:6deg;--d:.15s">E-signature tool</span>
-      <span class="tool" style="--x:-300px;--y:20px;--r:3deg;--d:.2s">Document storage</span>
-      <span class="tool" style="--x:310px;--y:30px;--r:-5deg;--d:.25s">Scheduling tool</span>
-      <span class="tool" style="--x:-380px;--y:110px;--r:-4deg;--d:.3s">Bill approval tool</span>
-      <span class="tool" style="--x:-110px;--y:120px;--r:5deg;--d:.35s">Collections tool</span>
-      <span class="tool" style="--x:140px;--y:115px;--r:-6deg;--d:.4s">Payment processing</span>
-      <span class="tool" style="--x:380px;--y:120px;--r:3deg;--d:.45s">SOP wiki</span>
-      <div class="core"><svg><use href="#mark"/></svg>cordevra</div>
-    </div>
-    <div class="stack-cap"><span id="stackText">One platform. Hover to see what's inside.</span></div>
+    <p class="migrate"><svg><use href="#ok"/></svg>Switching? <b>We move your clients, contacts and recurring work for you.</b></p>
+    <div class="hero-links"><a href="https://demo.cordevra.com" target="_blank" rel="noopener">Try the live demo →</a><a href="#pricing">See pricing →</a></div>
 
     <div class="shot-wrap">
-      <div class="shot-tabs" role="tablist" aria-label="Product screens"><button type="button" role="tab" aria-selected="true" data-i="0">Home</button><button type="button" role="tab" aria-selected="false" data-i="1">Work Management</button><button type="button" role="tab" aria-selected="false" data-i="2">Board view</button><button type="button" role="tab" aria-selected="false" data-i="3">Waiting on client</button><button type="button" role="tab" aria-selected="false" data-i="4">Client profile</button><button type="button" role="tab" aria-selected="false" data-i="5">Client folders</button><button type="button" role="tab" aria-selected="false" data-i="6">Client portal</button><button type="button" role="tab" aria-selected="false" data-i="7">Portal bill approvals</button></div>
+      <div class="shot-tabs" role="tablist" aria-label="Product screens"><button type="button" role="tab" aria-selected="true" data-i="0">Home</button><button type="button" role="tab" aria-selected="false" data-i="1">Work Management</button><button type="button" role="tab" aria-selected="false" data-i="2">Board view</button><button type="button" role="tab" aria-selected="false" data-i="3">Waiting on client</button><button type="button" role="tab" aria-selected="false" data-i="4">Client profile</button><button type="button" role="tab" aria-selected="false" data-i="5">Client folders</button><button type="button" role="tab" aria-selected="false" data-i="6">Client portal</button><button type="button" role="tab" aria-selected="false" data-i="7">Bill approvals</button></div>
       <div class="mock" id="mock" aria-roledescription="carousel" aria-label="Cordevra screens with sample data">
         <div class="mock-bar"><i></i><i></i><i></i><span>app.cordevra.com</span></div>
         <div class="slides" id="slides">
@@ -434,7 +465,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
           <img src="/app-client.webp" width="2580" height="1500" alt="Client profile dashboard with projects, recent documents and contacts" loading="lazy" data-title="Client profile" data-caption="Projects, documents, contacts, notes and tasks for each client on one page.">
           <img src="/app-files.webp" width="2580" height="1500" alt="Client files organized in folders with uploaded documents" loading="lazy" data-title="Client folders" data-caption="Organized folders per client, with what was shared and what the client uploaded.">
           <img src="/app-portal.webp" width="2580" height="1500" alt="Client portal home: action items, bills to approve and a financial snapshot" loading="lazy" data-title="Client portal" data-caption="What your clients see: what they owe you, bills to approve and a snapshot of their numbers, in their language.">
-          <img src="/app-portal-bills.webp" width="2580" height="1500" alt="Client portal bill approvals grouped by pay run with Approve, Hold and Reject" loading="lazy" data-title="Portal bill approvals" data-caption="Clients approve, hold or reject bills by pay run, right from their portal.">
+          <img src="/app-portal-bills.webp" width="2580" height="1500" alt="Payables: client bills grouped by pay run with their approval status" loading="lazy" data-title="Bill approvals" data-caption="Every client's bills by pay run: what is waiting on approval, on hold, approved and scheduled.">
         </div>
       </div>
       <div class="shot-ctrl">
@@ -447,18 +478,78 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
 </header>
 <div class="after-hero"></div>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Recurring workflows</span><span>Client portal</span><span>Custom forms</span><span>E-signatures</span><span>Booking links</span><span>Document folders</span><span>Invoices &amp; online payments</span><span>Bill approvals</span><span>Collections</span><span>Financial statements</span><span>W-9s &amp; 1099s</span><span>QuickBooks review</span><span>Text &amp; WhatsApp</span>
-    <span>Recurring workflows</span><span>Client portal</span><span>Custom forms</span><span>E-signatures</span><span>Booking links</span><span>Document folders</span><span>Invoices &amp; online payments</span><span>Bill approvals</span><span>Collections</span><span>Financial statements</span><span>W-9s &amp; 1099s</span><span>QuickBooks review</span><span>Text &amp; WhatsApp</span>
+<div class="trust" aria-label="Security">
+  <div class="wrap trust-in">
+    <span><svg><use href="#ok"/></svg>Encrypted in transit, sensitive data encrypted at rest</span>
+    <span><svg><use href="#ok"/></svg>Two-factor sign-in</span>
+    <span><svg><use href="#ok"/></svg>Audit log of every change and export</span>
+    <span><svg><use href="#ok"/></svg>QuickBooks Online connection included</span>
   </div>
 </div>
+
+<section class="section problem" id="problem">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">The problem</span>
+      <h2 style="margin-top:16px">What you pay today <span class="serif">vs. Cordevra</span></h2>
+      <p>Clients ignore emails. Questions sit in spreadsheets. Bills wait for an approval nobody can find. And you pay for a stack of tools that don't talk to each other.</p>
+    </div>
+    <div class="cost reveal">
+      <div class="cost-list" id="costList" aria-label="Tools you pay for today">
+        <label><input type="checkbox" checked data-c="45">Practice management<span>$45</span></label>
+        <label><input type="checkbox" checked data-c="30">Client portal<span>$30</span></label>
+        <label><input type="checkbox" checked data-c="30">Form builder<span>$30</span></label>
+        <label><input type="checkbox" checked data-c="25">E-signatures<span>$25</span></label>
+        <label><input type="checkbox" checked data-c="15">File storage<span>$15</span></label>
+        <label><input type="checkbox" checked data-c="12">Scheduling<span>$12</span></label>
+        <label><input type="checkbox" checked data-c="40">Bill approvals<span>$40</span></label>
+        <label><input type="checkbox" checked data-c="40">Collections<span>$40</span></label>
+        <label><input type="checkbox" checked data-c="25">Client texting<span>$25</span></label>
+      </div>
+      <div class="cost-out">
+        <div><small>Separate tools</small><b class="was" id="costTotal">~$262/month</b></div>
+        <div class="one"><small>Cordevra</small><b>$29<span>/month</span></b><em>all of it, included</em></div>
+        <p class="small">Untick what you don't use. Typical entry-level prices per month for one user, by category; yours may differ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="different">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">What only Cordevra does</span>
+      <h2 style="margin-top:16px">Your clients do their part. <span class="serif">You grow the firm.</span></h2>
+      <p>Client answers, approvals and payment promises flow straight into your work and into QuickBooks.</p>
+    </div>
+    <div class="diff">
+      <div class="tile mint reveal">
+        <span class="tag">QuickBooks Online</span>
+        <h3>Review, approvals and statements in the portal</h3>
+        <p>Clients answer transaction questions, approve bills and see their own Profit and Loss and Balance Sheet with charts, comparisons and PDF or Excel downloads. Answers go back to QuickBooks after your team approves.</p>
+        <div class="mini" aria-hidden="true"><div><span class="q">Office Depot · $84.20 · "What was this?"</span><span class="wait">Asked</span></div><div><span>Client answered: "Office supplies"</span><span class="ok">Synced to QuickBooks ✓</span></div></div>
+      </div>
+      <div class="tile reveal">
+        <span class="tag">Bill approvals</span>
+        <h3>Clients approve bills by pay run</h3>
+        <p>Each pay run lands in the client's portal. They approve, hold or reject each bill, with your own rules per client, and you pay on time without an email thread.</p>
+        <div class="mini" aria-hidden="true"><div><span>Pay run Thursday · 3 bills · $4,210</span><span class="ok">2 approved ✓</span></div><div><span>Acme Supply · $1,180</span><span class="wait">On hold: "wrong quantity"</span></div></div>
+      </div>
+      <div class="tile money reveal">
+        <span class="tag">Payables &amp; receivables</span>
+        <h3>Sell AP and AR as services, and earn more per client</h3>
+        <p>Turn payables and collections into monthly services you bill for. Collections that follow up on schedule in your client's name, with their invoice attached, and customers who answer "I'll pay by…" in one click. W-9s and 1099s handled before January.</p>
+        <div class="mini" aria-hidden="true"><div><span>3 bills · pay run Thursday</span><span class="ok">Approved ✓</span></div><div><span>Invoice 1022 · 19 days late</span><span class="wait">"I'll pay by Dec 28"</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="section" id="features">
   <div class="wrap">
     <div class="section-head center reveal">
       <span class="eyebrow">Features</span>
-      <h2 style="margin-top:16px">Built for how firms <span class="serif">actually</span> work</h2>
+      <h2 style="margin-top:16px">Everything else your firm runs on, <span class="serif">included</span></h2>
       <p>Every piece of your practice, connected, so nothing slips between tools.</p>
     </div>
     <div class="bento">
@@ -486,16 +577,6 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
         <h3>Ask your firm anything</h3>
         <p>Type a question in plain language, in English, Portuguese or Spanish, and jump straight to the answer: what's overdue, who owes documents, which bills wait for approval. Meeting notes turn into tasks.</p>
         <div class="viz ai-viz" aria-hidden="true"><div class="q">Who is still waiting on documents for the October close?</div><div class="a" id="aiAnswer"></div></div>
-      </div>
-      <div class="tile t-mid reveal">
-        <span class="tag">QuickBooks Online</span>
-        <h3>Review, approvals and statements in the portal</h3>
-        <p>Clients answer transaction questions, approve bills and see their own Profit and Loss and Balance Sheet with charts, comparisons and PDF or Excel downloads. Answers go back to QuickBooks after your team approves.</p>
-      </div>
-      <div class="tile t-mid reveal">
-        <span class="tag">Payables &amp; receivables</span>
-        <h3>Sell AP and AR as services</h3>
-        <p>Bill approvals with your own rules per client. Collections that follow up on schedule in your client's name, with their invoice attached, and customers who answer "I'll pay by…" in one click. W-9s and 1099s handled before January.</p>
       </div>
       <div class="tile t-sm reveal"><span class="tag">Forms &amp; e-sign</span><h3>Intake to signature</h3><p>Your own forms and engagement letters, answers on the client record.</p></div>
       <div class="tile t-sm reveal"><span class="tag">Billing</span><h3>Get paid online</h3><p>Invoices and card or ACH payments tied to the work you delivered.</p></div>
@@ -542,6 +623,25 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
   </div>
 </section>
 
+<section class="section">
+  <div class="wrap built">
+    <div class="reveal">
+      <span class="eyebrow">Why Cordevra</span>
+      <h2 style="margin-top:16px">Built inside a <span class="serif">working</span> accounting firm</h2>
+      <p style="color:var(--muted);font-size:18px;margin-top:16px">Cordevra is built by people who run client books every day. So it solves the problems firms actually have, not the ones software companies imagine.</p>
+      <div class="checks">
+        <div><svg><use href="#ok"/></svg>Designed around recurring, cycle-based work</div>
+        <div><svg><use href="#ok"/></svg>One subscription instead of a stack: forms, storage, payments, scheduling and AP/AR included</div>
+        <div><svg><use href="#ok"/></svg>A client experience that makes your firm look its best</div>
+      </div>
+    </div>
+    <div class="built-card reveal">
+      <blockquote>Built and run inside a bookkeeping firm, for the work it does every month: closes, pay runs, collections and client questions.</blockquote>
+      <cite><strong style="color:#fff">Cordevra LLC</strong> · <a href="mailto:support@cordevra.com" style="color:#5EEAD4">support@cordevra.com</a></cite>
+    </div>
+  </div>
+</section>
+
 <section class="section pricing" id="pricing">
   <div class="wrap">
     <div class="section-head center reveal">
@@ -550,7 +650,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
       <p>No add-on for the portal, forms, e-signatures, storage or scheduling. Your clients never pay for a seat.</p>
       <div class="toggle" role="group" aria-label="Billing period">
         <span class="knob" id="knob"></span>
-        <button type="button" data-period="yearly" aria-pressed="true">Yearly<span class="save">Save up to 26%</span></button>
+        <button type="button" data-period="yearly" aria-pressed="true">Yearly<span class="save">Best price</span></button>
         <button type="button" data-period="monthly" aria-pressed="false">Monthly</button>
       </div>
     </div>
@@ -627,33 +727,8 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
         <div class="calc-out" id="calcOut" aria-live="polite"></div>
       </div>
       <div class="reveal">
-        <div class="addons">
-          <div class="addon free"><b>Free</b><span>Client portal users, unlimited</span></div>
-          <div class="addon"><b>$10 / 500</b><span>Extra text and WhatsApp messages</span></div>
-          <div class="addon"><b>2.99% + 30¢</b><span>Per card payment, processing included</span></div>
-          <div class="addon"><b>1%, max $10</b><span>ACH bank payments</span></div>
-                  </div>
-        <p class="form-note" style="margin-top:14px">15-day free trial, no card needed. QuickBooks Online integration included in every plan.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap built">
-    <div class="reveal">
-      <span class="eyebrow">Why Cordevra</span>
-      <h2 style="margin-top:16px">Built inside a <span class="serif">working</span> accounting firm</h2>
-      <p style="color:var(--muted);font-size:18px;margin-top:16px">Cordevra is built by people who run client books every day. So it solves the problems firms actually have, not the ones software companies imagine.</p>
-      <div class="checks">
-        <div><svg><use href="#ok"/></svg>Designed around recurring, cycle-based work</div>
-        <div><svg><use href="#ok"/></svg>One subscription instead of a stack: forms, storage, payments, scheduling and AP/AR included</div>
-        <div><svg><use href="#ok"/></svg>A client experience that makes your firm look its best</div>
-      </div>
-    </div>
-    <div class="built-card reveal">
-      <blockquote>We run a bookkeeping firm, with controller-level and trust-account work for our clients. We built Cordevra because we were tired of paying for a dozen tools that never talked to each other.</blockquote>
-      <cite><strong style="color:#fff">The founding team</strong> · Bookkeeping firm owners</cite>
+        <p class="form-note" style="margin-top:14px">15-day free trial, no card needed. Client portal users are free and unlimited. QuickBooks Online integration included in every plan. Payment and message fees are in the <a href="#faq">FAQ</a>.</p>
+</div>
     </div>
   </div>
 </section>
@@ -665,7 +740,10 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
       <details><summary>Who is Cordevra for?</summary><p>Bookkeeping, accounting and tax firms, from solo practitioners to growing teams, that want clients, work and billing in one place.</p></details>
       <details><summary>How much does it cost?</summary><p>Solo is $29/month billed yearly ($39 month-to-month) for 1 user and up to 50 clients. Practice is $49 per user/month billed yearly ($59 month-to-month). Practice Plus is $69 per user/month billed yearly ($85 month-to-month) and adds AI, deeper reports, custom roles, a white-label portal and 250 text/WhatsApp messages per user each month.</p></details>
       <details><summary>What do founding firms get?</summary><p>The first 50 firms get 30% off for their first 12 months and free migration of their clients, contacts and recurring work. Start your free trial and ask us for your founding code at <a href="mailto:support@cordevra.com">support@cordevra.com</a>.</p></details>
-      <details><summary>What does it cost to take client payments?</summary><p>Card payments cost 2.99% + 30¢, processing included. ACH bank payments cost 1%, capped at $10 per payment.</p></details>
+      <details><summary>Are there any other fees?</summary><p>Only when you use them. Card payments your clients make cost 2.99% + 30¢, processing included. ACH bank payments cost 1%, capped at $10 per payment. Extra text and WhatsApp messages cost $10 per 500. Client portal users are always free.</p></details>
+      <details><summary>Do my clients need to learn something new?</summary><p>No. Clients get a link and sign in with a code sent to their email. The portal shows only what you asked of them, in English, Portuguese or Spanish, and works on their phone. Customers your clients collect from don't need an account at all: they answer from the email.</p></details>
+      <details><summary>Can I export my data if I leave?</summary><p>Yes, at any time. Every list in the app (clients, contacts, projects, invoices and more) exports to a file, and we provide a full export on request. Your data is yours.</p></details>
+      <details><summary>Is Cordevra a real company?</summary><p>Yes. Cordevra is built and run by Cordevra LLC, a US company, by people who run a bookkeeping firm. Questions go to a person at <a href="mailto:support@cordevra.com">support@cordevra.com</a>.</p></details>
       <details><summary>Do my clients pay for portal access?</summary><p>No. Client portal users are free and unlimited on every plan.</p></details>
       <details><summary>Is there a free trial?</summary><p>Yes, 15 days, and no card is needed to start.</p></details>
       <details><summary>Can I start today?</summary><p>Yes. Create your firm's account and start your 15-day free trial, no card needed. Your team and clients can join right away.</p></details>
@@ -676,9 +754,21 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
   </div>
 </section>
 
+<section class="section guides" id="guides" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head center reveal"><span class="eyebrow">Guides</span><h2 style="margin-top:16px">Practical guides for <span class="serif">bookkeeping firms</span></h2></div>
+    <div class="guide-cards reveal">
+      <a href="/blog/month-end-close-checklist"><span class="tag">Month-end</span><b>The month-end close checklist</b><span>Every step, in order, with who does what.</span></a>
+      <a href="/blog/collect-documents-from-clients"><span class="tag">Clients</span><b>How to collect documents from clients</b><span>Fewer reminders, fewer missing statements.</span></a>
+      <a href="/blog/how-to-price-bookkeeping-services"><span class="tag">Pricing</span><b>How to price bookkeeping services</b><span>Fixed fees, hourly and value pricing compared.</span></a>
+    </div>
+    <p style="text-align:center;margin-top:18px"><a href="/blog" class="more-link">All guides →</a></p>
+  </div>
+</section>
+
 <section class="final reveal" id="cta">
   <h2>Get your practice <span class="serif">in sync.</span></h2>
-  <p>Start your 15-day free trial today. No card needed.</p>
+  <p>Start your 15-day free trial today. No card needed. Or <a href="https://demo.cordevra.com" target="_blank" rel="noopener" style="color:var(--mint);font-weight:700">try the live demo</a> first.</p>
   <form class="waitlist js-waitlist" novalidate>
     <input type="email" name="email" placeholder="you@yourfirm.com" aria-label="Work email">
     <button class="btn btn-primary" type="submit">Start free trial →</button>
@@ -689,7 +779,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
   <div class="wrap">
     <div class="foot-cols">
       <div class="foot-col">
-        <a href="#" class="logo" style="font-size:18px;color:var(--ink)"><svg style="width:24px;height:24px"><use href="#mark"/></svg>cordevra</a>
+        <a href="#" class="logo" style="font-size:18px"><svg style="width:24px;height:24px"><use href="#mark"/></svg>cordevra</a>
         <p>One system for your entire bookkeeping firm.</p>
       </div>
       <div class="foot-col"><p class="foot-h">Features</p><a href="/client-portal-for-bookkeepers">Client portal</a><a href="/quickbooks-review">QuickBooks review</a><a href="/e-signatures-for-bookkeeping-firms">E-signatures</a><a href="/recurring-workflows">Recurring workflows</a><a href="#features">All features</a></div>
@@ -697,7 +787,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
       <div class="foot-col"><p class="foot-h">Company</p><a href="mailto:support@cordevra.com">support@cordevra.com</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div>
     </div>
     <div class="foot">
-      <span>Questions? <a href="mailto:support@cordevra.com" style="color:var(--accent-d);font-weight:700">support@cordevra.com</a></span>
+      <span>Questions? <a href="mailto:support@cordevra.com" style="font-weight:700">support@cordevra.com</a></span>
       <span>© 2026 Cordevra LLC. All rights reserved.</span>
     </div>
   </div>
@@ -717,18 +807,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 // rotating word in the headline
 const words = [...document.querySelectorAll('.rotator span')]; let wi = 0;
-if (!reduce) setInterval(() => { const prev = words[wi]; prev.classList.remove('on'); prev.classList.add('out'); setTimeout(() => prev.classList.remove('out'), 500); wi = (wi + 1) % words.length; words[wi].classList.add('on') }, 2200);
-
-// tool stack: cordevra alone; hover (or tap / Enter) shows the ten tools it includes
-const stack = document.getElementById('stack'), stackText = document.getElementById('stackText');
-const touch = matchMedia('(hover: none)').matches;
-const idle = touch ? 'One platform. Tap to see what\'s inside.' : 'One platform. Hover to see what\'s inside.';
-stackText.textContent = idle;
-function open(on){ stack.classList.toggle('open', on); stackText.textContent = on ? 'Ten tools firms pay for separately, all included.' : idle }
-stack.addEventListener('mouseenter', () => { if (!touch) open(true) });
-stack.addEventListener('mouseleave', () => { if (!touch) open(false) });
-stack.addEventListener('click', () => { if (touch) open(!stack.classList.contains('open')) });
-stack.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(!stack.classList.contains('open')) } });
+if (!reduce && words.length) setInterval(() => { const prev = words[wi]; prev.classList.remove('on'); prev.classList.add('out'); setTimeout(() => prev.classList.remove('out'), 500); wi = (wi + 1) % words.length; words[wi].classList.add('on') }, 2200);
 
 // product shot: flattens as you scroll, tilts with the mouse
 const mock = document.getElementById('mock');
@@ -776,6 +855,11 @@ function setPeriod(p){
 btns.forEach(b => b.addEventListener('click', () => setPeriod(b.dataset.period)));
 addEventListener('resize', placeKnob); requestAnimationFrame(placeKnob);
 
+// what you pay today
+const costBoxes = [...document.querySelectorAll('#costList input')], costTotal = document.getElementById('costTotal');
+const renderCost = () => { const t = costBoxes.reduce((a, c) => a + (c.checked ? +c.dataset.c : 0), 0); costTotal.textContent = '~$' + t + '/month' };
+costBoxes.forEach(c => c.addEventListener('change', renderCost)); renderCost();
+
 // team-size calculator
 const seats = document.getElementById('seats'), seatsOut = document.getElementById('seatsOut'), out = document.getElementById('calcOut');
 const PRICES = {yearly:{solo:29, practice:49, plus:69}, monthly:{solo:39, practice:59, plus:85}};
@@ -783,7 +867,7 @@ const money = n => '$' + n.toLocaleString('en-US');
 function renderCalc(){
   const n = +seats.value, P = PRICES[period]; seatsOut.textContent = n;
   const rows = [];
-  rows.push(n === 1 ? `<div class="${n === 1 ? 'best' : ''}"><span>Solo</span><b>${money(P.solo)}/mo</b></div>` : `<div><span>Solo</span><span class="na">1 user only</span></div>`);
+  if (n === 1) rows.push(`<div class="best"><span>Solo</span><b>${money(P.solo)}/mo</b></div>`);
   rows.push(`<div class="${n > 1 ? 'best' : ''}"><span>Practice · ${n} user${n > 1 ? 's' : ''}</span><b>${money(P.practice * n)}/mo</b></div>`);
   rows.push(`<div><span>Practice Plus · ${n} user${n > 1 ? 's' : ''}</span><b>${money(P.plus * n)}/mo</b></div>`);
   rows.push(`<div><span>Founding firms, first 12 months</span><b>${money(Math.round((n === 1 ? P.solo : P.practice * n) * .7))}/mo</b></div>`);

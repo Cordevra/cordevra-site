@@ -133,15 +133,20 @@ details p{color:var(--muted);margin-top:10px;font-size:16px}
 .final .links a{color:var(--mint)}
 .final .links a:hover{text-decoration:underline}
 
-/* footer (same as home) */
-footer{padding:48px 0;border-top:1px solid var(--line);margin-top:96px}
-.foot-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;font-size:14px;color:var(--muted);margin-bottom:32px}
+/* footer: dark, like the hero (Nat, Dec 19: "more tech, modern") */
+footer{padding:64px 0 40px;margin-top:96px;background:#0B1624;color:#9FB0C3;border-top:1px solid rgba(94,234,212,.12);position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;inset:-40% -10% auto auto;width:520px;height:520px;background:radial-gradient(closest-side,rgba(14,147,132,.22),transparent);pointer-events:none}
+footer .wrap{position:relative}
+footer .logo{color:#fff!important}
+.foot-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;font-size:14px;color:#9FB0C3;margin-bottom:32px}
 .foot-cols p{max-width:260px;margin-top:10px}
 .foot-col{display:grid;gap:8px;align-content:start}
-.foot-h{font-weight:800;color:var(--ink);font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 4px!important}
-.foot-cols a:hover{color:var(--ink)}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:24px}
-.foot a:hover{color:var(--ink)}
+.foot-h{font-weight:800;color:#fff;font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 4px!important}
+.foot-cols a{color:#9FB0C3}
+.foot-cols a:hover,.foot a:hover{color:#5EEAD4}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:#7E90A6;border-top:1px solid rgba(255,255,255,.08);padding-top:24px}
+.foot a{color:#5EEAD4!important}
+
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:860px){.cards{grid-template-columns:1fr 1fr}.foot-cols{grid-template-columns:1fr 1fr}}
