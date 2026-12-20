@@ -713,7 +713,7 @@ footer .logo{color:#fff!important}
     <div class="calc">
       <div class="calc-box reveal">
         <h3>What would your firm pay?</h3>
-        <p class="small">Move the slider to your team size. Prices per month, before the founding-firm discount.</p>
+        <p class="small">Move the slider to your team size. Each user is priced by the step they fall in: the first user, users 2–5, then users 6 and up. Prices per month, before the founding-firm discount.</p>
         <div class="range-row">
           <label for="seats">Team members <output id="seatsOut">4</output></label>
           <input type="range" id="seats" min="1" max="30" value="4">
@@ -864,8 +864,9 @@ function renderCalc(){
   const mid = Math.max(0, Math.min(n, 5) - 1), top = Math.max(0, n - 5);
   const total = T[0] + mid * T[1] + top * T[2];
   const rows = [`<div><span>First user</span><b>${money(T[0])}/mo</b></div>`];
-  if (mid) rows.push(`<div><span>Users 2–${Math.min(n, 5)} · ${mid} × ${money(T[1])}</span><b>${money(mid * T[1])}/mo</b></div>`);
-  if (top) rows.push(`<div><span>Users 6–${n} · ${top} × ${money(T[2])}</span><b>${money(top * T[2])}/mo</b></div>`);
+  const span = (a, b) => a === b ? `User ${a}` : `Users ${a}–${b}`;
+  if (mid) rows.push(`<div><span>${span(2, Math.min(n, 5))} · ${mid} × ${money(T[1])}</span><b>${money(mid * T[1])}/mo</b></div>`);
+  if (top) rows.push(`<div><span>${span(6, n)} · ${top} × ${money(T[2])}</span><b>${money(top * T[2])}/mo</b></div>`);
   rows.push(`<div class="best"><span>Total · ${n} user${n > 1 ? 's' : ''}</span><b>${money(total)}/mo</b></div>`);
   rows.push(`<div><span>Founding firms, first 12 months</span><b>${money(Math.round(total * .7))}/mo</b></div>`);
   out.innerHTML = rows.join('');
