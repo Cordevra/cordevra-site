@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cordevra — Stop chasing clients for answers</title>
-<meta name="description" content="One system for your entire bookkeeping firm: practice management, client portal, forms, e-signatures, documents, payments, scheduling, payables and receivables, and QuickBooks review. Plans from $29/month. Start your 15-day free trial.">
-<meta property="og:title" content="Cordevra — Stop chasing clients for answers">
-<meta property="og:description" content="Practice management, client portal, forms, e-signatures, payments, scheduling and QuickBooks review in one platform for bookkeeping firms. Plans from $29/month.">
+<title>Cordevra — One system for your entire firm</title>
+<meta name="description" content="One system for your entire bookkeeping firm: practice management, client portal, forms, e-signatures, documents, payments, scheduling, payables and receivables, and QuickBooks review. One plan with everything included, from $49/month. Start your 15-day free trial.">
+<meta property="og:title" content="Cordevra — One system for your entire firm">
+<meta property="og:description" content="Practice management, client portal, forms, e-signatures, payments, scheduling and QuickBooks review in one platform for bookkeeping firms. One plan with everything included, from $49/month.">
 <link rel="canonical" href="https://www.cordevra.com/">
 <meta property="og:url" content="https://www.cordevra.com/">
 <meta property="og:type" content="website">
@@ -224,6 +224,10 @@ nav.light .nav-in{background:rgba(255,255,255,.85);color:var(--ink);border-color
 .plan .btn{width:100%}
 .plan .btn-ghost{background:var(--soft);color:var(--ink)}
 .plan .btn-ghost:hover{background:var(--accent-l)}
+.plan.included{margin-top:18px}
+.plan.included ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.plan.included .btn{width:auto;align-self:flex-start;padding-left:28px;padding-right:28px}
+@media (max-width:720px){.plan.included ul{grid-template-columns:1fr}}
 .founding{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-radius:24px;padding:24px 28px;background:linear-gradient(110deg,#0E1A2B,#16343F 60%,#0E9384);color:#fff}
 .founding h3{font-size:22px}
 .founding p{color:#C9D3E0;font-size:15px;margin-top:4px}
@@ -426,8 +430,9 @@ footer .logo{color:#fff!important}
   <div class="nav-in">
     <a href="#" class="logo" aria-label="Cordevra home"><svg><use href="#mark"/></svg>cordevra</a>
     <div class="nav-links">
-      <div class="drop"><a href="#features" class="drop-t" aria-haspopup="true">Features</a><div class="drop-m"><div><a href="/client-portal-for-bookkeepers">Client portal</a><a href="/quickbooks-review">QuickBooks review</a><a href="/e-signatures-for-bookkeeping-firms">E-signatures</a><a href="/recurring-workflows">Recurring workflows</a><a href="#features" class="all">All features</a></div></div></div>
+      <div class="drop"><a href="#features" class="drop-t" aria-haspopup="true">Features</a><div class="drop-m"><div><a href="/client-portal-for-bookkeepers">Client portal</a><a href="/quickbooks-review">QuickBooks review</a><a href="/e-signatures-for-bookkeeping-firms">E-signatures</a><a href="/recurring-workflows">Recurring workflows</a><a href="/integrations">Integrations</a><a href="#features" class="all">All features</a></div></div></div>
       <a href="#how" class="opt">How it works</a>
+      <a href="/integrations" class="opt">Integrations</a>
       <a href="#pricing">Pricing</a>
       <a href="/blog">Blog</a>
       <a href="#faq">FAQ</a>
@@ -441,9 +446,9 @@ footer .logo{color:#fff!important}
   <div class="grid" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <span class="eyebrow dark"><span class="pulse"></span>Now open · 15-day free trial</span>
-    <h1>Stop chasing clients<br><span class="serif">for answers.</span></h1>
-    <p class="for-line">They reply in the portal, and it lands in QuickBooks. <b>One system for your entire firm.</b></p>
-    <p class="lead">Workflows, client portal and QuickBooks review in one place. From <b>$29/month</b>.</p>
+    <h1>One system.<br><span class="serif">Your entire firm.</span></h1>
+    <p class="for-line">Clients reply in the portal, and it lands in QuickBooks. <b>No more chasing.</b></p>
+    <p class="lead">Workflows, client portal and QuickBooks review in one place. <b>One plan with everything included</b>, from <b>$49/month</b>.</p>
 
     <form class="waitlist js-waitlist" novalidate>
       <input type="email" name="email" placeholder="you@yourfirm.com" aria-label="Work email">
@@ -464,7 +469,7 @@ footer .logo{color:#fff!important}
           <img src="/app-waiting.webp" width="2580" height="1500" alt="Waiting on client board of document requests, questions and signatures" loading="lazy" data-title="Waiting on client" data-caption="Everything clients still owe, by how long they've had it, with one-click reminders.">
           <img src="/app-client.webp" width="2580" height="1500" alt="Client profile dashboard with projects, recent documents and contacts" loading="lazy" data-title="Client profile" data-caption="Projects, documents, contacts, notes and tasks for each client on one page.">
           <img src="/app-files.webp" width="2580" height="1500" alt="Client files organized in folders with uploaded documents" loading="lazy" data-title="Client folders" data-caption="Organized folders per client, with what was shared and what the client uploaded.">
-          <img src="/app-portal.webp" width="2580" height="1500" alt="Client portal home: action items, bills to approve and a financial snapshot" loading="lazy" data-title="Client portal" data-caption="What your clients see: what they owe you, bills to approve and a snapshot of their numbers, in their language.">
+          <img src="/app-portal.webp" width="2580" height="1500" alt="The client portal as your client sees it: action items, bills to approve and a financial snapshot" loading="lazy" data-title="Client portal" data-caption="What your clients see in their own portal, with your firm's name and logo: what you need from them, bills to approve and a snapshot of their numbers, in their language.">
           <img src="/app-portal-bills.webp" width="2580" height="1500" alt="Payables: client bills grouped by pay run with their approval status" loading="lazy" data-title="Bill approvals" data-caption="Every client's bills by pay run: what is waiting on approval, on hold, approved and scheduled.">
         </div>
       </div>
@@ -508,7 +513,7 @@ footer .logo{color:#fff!important}
       </div>
       <div class="cost-out">
         <div><small>Separate tools</small><b class="was" id="costTotal">~$262/month</b></div>
-        <div class="one"><small>Cordevra</small><b>$29<span>/month</span></b><em>all of it, included</em></div>
+        <div class="one"><small>Cordevra</small><b>$49<span>/month</span></b><em>all of it, included · 1 user, billed yearly</em></div>
         <p class="small">Untick what you don't use. Typical entry-level prices per month for one user, by category; yours may differ.</p>
       </div>
     </div>
@@ -575,7 +580,7 @@ footer .logo{color:#fff!important}
       <div class="tile dark t-wide reveal">
         <span class="tag">Ask Cordevra</span>
         <h3>Ask your firm anything</h3>
-        <p>Type a question in plain language, in English, Portuguese or Spanish, and jump straight to the answer: what's overdue, who owes documents, which bills wait for approval. Meeting notes turn into tasks.</p>
+        <p>Type a question in plain language, in English, Portuguese or Spanish, and jump straight to the answer: what's overdue, who owes documents, which bills wait for approval.</p>
         <div class="viz ai-viz" aria-hidden="true"><div class="q">Who is still waiting on documents for the October close?</div><div class="a" id="aiAnswer"></div></div>
       </div>
       <div class="tile t-sm reveal"><span class="tag">Forms &amp; e-sign</span><h3>Intake to signature</h3><p>Your own forms and engagement letters, answers on the client record.</p></div>
@@ -647,7 +652,7 @@ footer .logo{color:#fff!important}
     <div class="section-head center reveal">
       <span class="eyebrow">Pricing</span>
       <h2 style="margin-top:16px">One price. <span class="serif">Every tool.</span></h2>
-      <p>No add-on for the portal, forms, e-signatures, storage or scheduling. Your clients never pay for a seat.</p>
+      <p>One plan with every tool included, priced per user, and lower for each step of users. No add-ons. Your clients never pay for a seat.</p>
       <div class="toggle" role="group" aria-label="Billing period">
         <span class="knob" id="knob"></span>
         <button type="button" data-period="yearly" aria-pressed="true">Yearly<span class="save">Best price</span></button>
@@ -657,55 +662,44 @@ footer .logo{color:#fff!important}
 
     <div class="plans">
       <div class="plan reveal">
-        <h3>Solo</h3>
-        <p class="for">For the independent bookkeeper running the whole practice.</p>
-        <div class="amount"><span class="num"><sup>$</sup><span data-y="29" data-m="39">29</span></span><span class="per">/month</span></div>
-        <div class="billed" data-y="billed yearly ($348/year)" data-m="billed monthly">billed yearly ($348/year)</div>
-        <ul>
-          <li><svg><use href="#ok"/></svg>1 user, up to 50 clients</li>
-          <li><svg><use href="#ok"/></svg>The full practice platform</li>
-          <li><svg><use href="#ok"/></svg>Workflows, tasks and deadlines</li>
-          <li><svg><use href="#ok"/></svg>Client portal, forms and e-signatures</li>
-          <li><svg><use href="#ok"/></svg>Documents, billing and online payments</li>
-          <li><svg><use href="#ok"/></svg>Calendar and booking links</li>
-          <li><svg><use href="#ok"/></svg>Payables, receivables and QuickBooks review</li>
-        </ul>
-        <a href="https://app.cordevra.com/register" class="btn btn-ghost">Start free trial</a>
+        <h3>First user</h3>
+        <p class="for">The full Cordevra platform for you.</p>
+        <div class="amount"><span class="num"><sup>$</sup><span data-y="49" data-m="59">49</span></span><span class="per">/month</span></div>
+        <div class="billed" data-y="billed yearly" data-m="month-to-month">billed yearly</div>
       </div>
       <div class="plan reveal">
-        <span class="badge">Recommended</span>
-        <h3>Practice</h3>
-        <p class="for">The full practice platform for firms with a team.</p>
-        <div class="amount"><span class="num"><sup>$</sup><span data-y="49" data-m="59">49</span></span><span class="per">per user<br>/month</span></div>
-        <div class="billed" data-y="billed yearly" data-m="billed monthly">billed yearly</div>
-        <ul>
-          <li><svg><use href="#ok"/></svg>Everything in Solo, for your whole team</li>
-          <li><svg><use href="#ok"/></svg>Add as many team members as you need</li>
-          <li><svg><use href="#ok"/></svg>Team roles, assignments and reviews</li>
-          <li><svg><use href="#ok"/></svg>Bill approvals and automatic collections</li>
-          <li><svg><use href="#ok"/></svg>W-9s and 1099 prep</li>
-          <li><svg><use href="#ok"/></svg>Playbook for your firm's SOPs</li>
-        </ul>
-        <a href="https://app.cordevra.com/register" class="btn btn-primary">Start free trial</a>
+        <span class="badge">Lower per user</span>
+        <h3>Users 2–5</h3>
+        <p class="for">Each team member you add, up to five users.</p>
+        <div class="amount"><span class="num"><sup>$</sup><span data-y="37" data-m="45">37</span></span><span class="per">per user<br>/month</span></div>
+        <div class="billed" data-y="billed yearly" data-m="month-to-month">billed yearly</div>
       </div>
-      <div class="plan star reveal">
-        <span class="badge">Most complete</span>
-        <h3>Practice Plus</h3>
-        <p class="for">AI, deeper reporting and a portal with your own brand.</p>
-        <div class="amount"><span class="num"><sup>$</sup><span data-y="69" data-m="85">69</span></span><span class="per">per user<br>/month</span></div>
-        <div class="billed" data-y="billed yearly" data-m="billed monthly">billed yearly</div>
-        <ul>
-          <li><svg><use href="#ok"/></svg>Everything in Practice</li>
-          <li><svg><use href="#ok"/></svg>Ask Cordevra AI over your firm's data</li>
-          <li><svg><use href="#ok"/></svg>Smart document sorting</li>
-          <li><svg><use href="#ok"/></svg>Meeting notes → tasks</li>
-          <li><svg><use href="#ok"/></svg>Capacity and profit reports, custom roles</li>
-          <li><svg><use href="#ok"/></svg>White-label portal on your own domain</li>
-          <li><svg><use href="#ok"/></svg>250 text/WhatsApp messages per user/month</li>
-          <li><svg><use href="#ok"/></svg>Priority support</li>
-        </ul>
-        <a href="https://app.cordevra.com/register" class="btn btn-light">Start free trial</a>
+      <div class="plan reveal">
+        <h3>Users 6 and up</h3>
+        <p class="for">Growing teams pay less for every user after the fifth.</p>
+        <div class="amount"><span class="num"><sup>$</sup><span data-y="29" data-m="35">29</span></span><span class="per">per user<br>/month</span></div>
+        <div class="billed" data-y="billed yearly" data-m="month-to-month">billed yearly</div>
       </div>
+    </div>
+
+    <div class="plan star included reveal">
+      <span class="badge">One plan · everything included</span>
+      <h3>Every user gets all of Cordevra</h3>
+      <ul>
+        <li><svg><use href="#ok"/></svg>Clients, leads and contacts, unlimited clients</li>
+        <li><svg><use href="#ok"/></svg>Recurring workflows, tasks and deadlines</li>
+        <li><svg><use href="#ok"/></svg>Client portal with your firm's brand, free for every client</li>
+        <li><svg><use href="#ok"/></svg>Forms, e-signatures and document storage</li>
+        <li><svg><use href="#ok"/></svg>Billing, online card and ACH payments</li>
+        <li><svg><use href="#ok"/></svg>Calendar and booking links</li>
+        <li><svg><use href="#ok"/></svg>QuickBooks review, bill approvals and collections</li>
+        <li><svg><use href="#ok"/></svg>W-9s and 1099 prep</li>
+        <li><svg><use href="#ok"/></svg>Team roles, custom permissions and reviews</li>
+        <li><svg><use href="#ok"/></svg>Time tracking, capacity and profit reports</li>
+        <li><svg><use href="#ok"/></svg>100 text/WhatsApp messages per user each month, shared by the firm</li>
+        <li><svg><use href="#ok"/></svg>Text, WhatsApp and email with clients, all logged</li>
+      </ul>
+      <a href="https://app.cordevra.com/register" class="btn btn-light">Start free trial</a>
     </div>
 
     <div class="founding reveal">
@@ -727,7 +721,7 @@ footer .logo{color:#fff!important}
         <div class="calc-out" id="calcOut" aria-live="polite"></div>
       </div>
       <div class="reveal">
-        <p class="form-note" style="margin-top:14px">15-day free trial, no card needed. Client portal users are free and unlimited. QuickBooks Online integration included in every plan. Payment and message fees are in the <a href="#faq">FAQ</a>.</p>
+        <p class="form-note" style="margin-top:14px">15-day free trial, no card needed. Client portal users are free and unlimited. QuickBooks Online integration included. Payment and extra message fees are in the <a href="#faq">FAQ</a>.</p>
 </div>
     </div>
   </div>
@@ -737,10 +731,10 @@ footer .logo{color:#fff!important}
   <div class="wrap">
     <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2 style="margin-top:16px">Questions, answered</h2></div>
     <div class="faq reveal">
-      <details><summary>Who is Cordevra for?</summary><p>Bookkeeping, accounting and tax firms, from solo practitioners to growing teams, that want clients, work and billing in one place.</p></details>
-      <details><summary>How much does it cost?</summary><p>Solo is $29/month billed yearly ($39 month-to-month) for 1 user and up to 50 clients. Practice is $49 per user/month billed yearly ($59 month-to-month). Practice Plus is $69 per user/month billed yearly ($85 month-to-month) and adds AI, deeper reports, custom roles, a white-label portal and 250 text/WhatsApp messages per user each month.</p></details>
+      <details><summary>Who is Cordevra for?</summary><p>Bookkeeping, accounting and tax firms, from one-person practices to growing teams, that want clients, work and billing in one place.</p></details>
+      <details><summary>How much does it cost?</summary><p>One plan with everything included, priced per user in steps. Billed yearly: $49/month for the first user, $37 per user for users 2 to 5, and $29 per user from the sixth user. Month-to-month: $59, $45 and $35. For example, a firm with 3 users pays $123/month billed yearly ($149 month-to-month). Each user includes 100 text/WhatsApp messages per month, shared by the firm.</p></details>
       <details><summary>What do founding firms get?</summary><p>The first 50 firms get 30% off for their first 12 months and free migration of their clients, contacts and recurring work. Start your free trial and ask us for your founding code at <a href="mailto:support@cordevra.com">support@cordevra.com</a>.</p></details>
-      <details><summary>Are there any other fees?</summary><p>Only when you use them. Card payments your clients make cost 2.99% + 30¢, processing included. ACH bank payments cost 1%, capped at $10 per payment. Extra text and WhatsApp messages cost $10 per 500. Client portal users are always free.</p></details>
+      <details><summary>Are there any other fees?</summary><p>Only when you use them. Card payments your clients make cost 2.99% + 30¢, processing included. ACH bank payments cost 1%, capped at $10 per payment. Text and WhatsApp messages beyond the 100 per user included each month cost $10 per 500. Client portal users are always free.</p></details>
       <details><summary>Do my clients need to learn something new?</summary><p>No. Clients get a link and sign in with a code sent to their email. The portal shows only what you asked of them, in English, Portuguese or Spanish, and works on their phone. Customers your clients collect from don't need an account at all: they answer from the email.</p></details>
       <details><summary>Can I export my data if I leave?</summary><p>Yes, at any time. Every list in the app (clients, contacts, projects, invoices and more) exports to a file, and we provide a full export on request. Your data is yours.</p></details>
       <details><summary>Is Cordevra a real company?</summary><p>Yes. Cordevra is built and run by Cordevra LLC, a US company, by people who run a bookkeeping firm. Questions go to a person at <a href="mailto:support@cordevra.com">support@cordevra.com</a>.</p></details>
@@ -782,7 +776,7 @@ footer .logo{color:#fff!important}
         <a href="#" class="logo" style="font-size:18px"><svg style="width:24px;height:24px"><use href="#mark"/></svg>cordevra</a>
         <p>One system for your entire bookkeeping firm.</p>
       </div>
-      <div class="foot-col"><p class="foot-h">Features</p><a href="/client-portal-for-bookkeepers">Client portal</a><a href="/quickbooks-review">QuickBooks review</a><a href="/e-signatures-for-bookkeeping-firms">E-signatures</a><a href="/recurring-workflows">Recurring workflows</a><a href="#features">All features</a></div>
+      <div class="foot-col"><p class="foot-h">Features</p><a href="/client-portal-for-bookkeepers">Client portal</a><a href="/quickbooks-review">QuickBooks review</a><a href="/e-signatures-for-bookkeeping-firms">E-signatures</a><a href="/recurring-workflows">Recurring workflows</a><a href="/integrations">Integrations</a><a href="#features">All features</a></div>
       <div class="foot-col"><p class="foot-h">Resources</p><a href="/blog">Blog</a><a href="#pricing">Pricing</a><a href="https://demo.cordevra.com" target="_blank" rel="noopener">Live demo</a><a href="#faq">FAQ</a></div>
       <div class="foot-col"><p class="foot-h">Company</p><a href="mailto:support@cordevra.com">support@cordevra.com</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div>
     </div>
@@ -862,15 +856,18 @@ costBoxes.forEach(c => c.addEventListener('change', renderCost)); renderCost();
 
 // team-size calculator
 const seats = document.getElementById('seats'), seatsOut = document.getElementById('seatsOut'), out = document.getElementById('calcOut');
-const PRICES = {yearly:{solo:29, practice:49, plus:69}, monthly:{solo:39, practice:59, plus:85}};
+// One plan priced per user in steps (decision #154): first user, users 2-5, users 6 and up.
+const TIERS = {yearly:[49, 37, 29], monthly:[59, 45, 35]};
 const money = n => '$' + n.toLocaleString('en-US');
 function renderCalc(){
-  const n = +seats.value, P = PRICES[period]; seatsOut.textContent = n;
-  const rows = [];
-  if (n === 1) rows.push(`<div class="best"><span>Solo</span><b>${money(P.solo)}/mo</b></div>`);
-  rows.push(`<div class="${n > 1 ? 'best' : ''}"><span>Practice · ${n} user${n > 1 ? 's' : ''}</span><b>${money(P.practice * n)}/mo</b></div>`);
-  rows.push(`<div><span>Practice Plus · ${n} user${n > 1 ? 's' : ''}</span><b>${money(P.plus * n)}/mo</b></div>`);
-  rows.push(`<div><span>Founding firms, first 12 months</span><b>${money(Math.round((n === 1 ? P.solo : P.practice * n) * .7))}/mo</b></div>`);
+  const n = +seats.value, T = TIERS[period]; seatsOut.textContent = n;
+  const mid = Math.max(0, Math.min(n, 5) - 1), top = Math.max(0, n - 5);
+  const total = T[0] + mid * T[1] + top * T[2];
+  const rows = [`<div><span>First user</span><b>${money(T[0])}/mo</b></div>`];
+  if (mid) rows.push(`<div><span>Users 2–${Math.min(n, 5)} · ${mid} × ${money(T[1])}</span><b>${money(mid * T[1])}/mo</b></div>`);
+  if (top) rows.push(`<div><span>Users 6–${n} · ${top} × ${money(T[2])}</span><b>${money(top * T[2])}/mo</b></div>`);
+  rows.push(`<div class="best"><span>Total · ${n} user${n > 1 ? 's' : ''}</span><b>${money(total)}/mo</b></div>`);
+  rows.push(`<div><span>Founding firms, first 12 months</span><b>${money(Math.round(total * .7))}/mo</b></div>`);
   out.innerHTML = rows.join('');
 }
 seats.addEventListener('input', renderCalc); renderCalc();
