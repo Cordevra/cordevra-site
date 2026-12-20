@@ -91,7 +91,7 @@
       }
     },
     {
-      "src": "/(client-portal-for-bookkeepers|quickbooks-review|e-signatures-for-bookkeeping-firms|recurring-workflows|blog)/?",
+      "src": "/(client-portal-for-bookkeepers|quickbooks-review|e-signatures-for-bookkeeping-firms|recurring-workflows|integrations|blog)/?",
       "dest": "/$1/index.html"
     },
     {
