@@ -8,6 +8,7 @@ Website: https://www.cordevra.com/ · App: https://app.cordevra.com/ · Live dem
 - Recurring workflows: templates for monthly, quarterly and yearly work; tasks, deadlines and boards that roll forward each cycle.
 - Client portal: clients sign in with an emailed code, upload documents, answer questions, approve bills and sign, in English, Portuguese or Spanish. Client portal users are free and unlimited.
 - QuickBooks Online review: clients answer transaction questions in the portal and approved answers sync back to QuickBooks; Month End checks; bill approvals; W-9 collection and 1099 vendors; financial statements in the portal.
+- Financial dashboard for each client from their own QuickBooks Online: KPIs compared with last year, charts by month, accountant notes, budget vs actual, a 13-week cash forecast, targets, PDF, password-protected share links and a monthly send. Clients also see it in the portal.
 - Forms and e-signatures with a signing certificate and audit trail.
 - Email, text and WhatsApp with clients, all logged on the client record.
 - Booking, documents, proposals, invoices and online payments (card and ACH).
@@ -25,4 +26,5 @@ One plan with everything included, priced per user in steps: billed yearly $49/m
 - [Integrations](https://www.cordevra.com/integrations)
 - [Security](https://www.cordevra.com/security)
 - [Blog: guides for bookkeeping firms](https://www.cordevra.com/blog)
+- [Guide: monthly financial dashboard for bookkeeping clients](https://www.cordevra.com/blog/financial-dashboard-for-bookkeeping-clients)
 - [Privacy Policy](https://www.cordevra.com/privacy.html) · [Terms](https://www.cordevra.com/terms.html)
